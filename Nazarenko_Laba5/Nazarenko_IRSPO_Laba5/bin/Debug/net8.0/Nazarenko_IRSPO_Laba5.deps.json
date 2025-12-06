@@ -1,0 +1,23 @@
+﻿{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Nazarenko_IRSPO_Laba5/1.0.0": {
+        "runtime": {
+          "Nazarenko_IRSPO_Laba5.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Nazarenko_IRSPO_Laba5/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,15 @@
+﻿C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\bin\Debug\net8.0\Nazarenko_IRSPO_Laba5.exe
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\bin\Debug\net8.0\Nazarenko_IRSPO_Laba5.deps.json
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\bin\Debug\net8.0\Nazarenko_IRSPO_Laba5.runtimeconfig.json
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\bin\Debug\net8.0\Nazarenko_IRSPO_Laba5.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\bin\Debug\net8.0\Nazarenko_IRSPO_Laba5.pdb
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\Nazarenko_IRSPO_Laba5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\Nazarenko_IRSPO_Laba5.AssemblyInfoInputs.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\Nazarenko_IRSPO_Laba5.AssemblyInfo.cs
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\Nazarenko_IRSPO_Laba5.csproj.CoreCompileInputs.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\Nazarenko_IRSPO_Laba5.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\refint\Nazarenko_IRSPO_Laba5.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\Nazarenko_IRSPO_Laba5.pdb
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\Nazarenko_IRSPO_Laba5.genruntimeconfig.cache
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\ref\Nazarenko_IRSPO_Laba5.dll
+C:\Users\asmed\OneDrive\Documentos\c#(ИРСПО)_Леоньтьев\Nazarenko_IRSPO_Laba5\Nazarenko_IRSPO_Laba5\obj\Debug\net8.0\Nazarenko_IRSPO_Laba5.sourcelink.json
